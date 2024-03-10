@@ -1,4 +1,3 @@
-# API
 ## Create
 Creates a new Node that holds the supplied `newItem` as its data value
 ```C
