@@ -1,4 +1,31 @@
-## Create
+# Basic Structure
+At their core other structures (Queues & Stacks) are just restricted implementations of a Linked List. This API describes the make up of a Doubly Linked List
+
+## Core
+At its core a Linked List is an organized collection of "objects" that are linked together through references. These objects are not "fully meshed" meaning there is a link between every object to every other object. Instead each object is linked such as to reflect a list like structure. In an example with 3 objects (A, B, C). A and B are connected to each other, and B and C are connected to each other but A and C are not connected to each other.
+
+```
+typedef struct node {
+    struct node* next;
+    struct node* prev;
+    void* data;
+
+} node_t;
+```
+More concretely in the definition a `node` as this ambiguous object which will in fact hold some `data`, has two references one to its sequential `next` and `previous` items as relative to its position in the list.
+
+Applying structure around this idea. A Doubly Linked List `list` is defined as two nodes which keep references to the beginning `head` and ending `tail` of the list as well as a count of items `size` in the list 
+```
+typedef struct list {
+    node_t* head;
+    node_t* tail;
+    unsigned long size;
+
+} list_t;
+```
+
+## Functions
+### newNode
 Creates a new Node that holds the supplied `newItem` as its data value
 ```C
 node_t* newNode(void* newItem);
