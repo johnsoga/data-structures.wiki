@@ -24,6 +24,7 @@ typedef struct list {
 ```
 
 ## Functions
+
 ### newNode
 Creates a new Node that holds the supplied `newItem` as its data value
 ```C
@@ -31,21 +32,21 @@ node_t* newNode(void* newItem);
 ```
 **Returns:** `NULL` if unable to allocate memory for the new Node; otherwise the new Node
 
+### newList
 Creates an empty Linked List
 ```C
 list_t* newList();
 ```
 **Returns:** `NULL` if unable to allocate memory for the new Linked List; otherwise the new Linked List
 
-
-
-## Modify (Add, Remove)
+### insertFirst
 Adds a new item to the top/beginning of the list, aka position 1
 ```C
 int insertFirst(list_t* list, void* newItem);
 ```
 **Returns:** `0` on failure, `1` on success
 
+### insertLast
 Adds a new item to bottom/end of the list, aka position (current size of the list + 1)
 ```C
 int insertLast(list_t* list, void* newItem);
