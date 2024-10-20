@@ -1,4 +1,3 @@
-# Basic Structure
 At their core other structures (Queues & Stacks) are just restricted implementations of a Linked List. This API describes the make up of a Doubly Linked List
 
 ## Core
